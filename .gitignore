@@ -4,3 +4,5 @@ bin/
 *.pdb
 *.ilk
 .vscode/ipch/
+vault.txt
+master.hash
